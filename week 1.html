@@ -1,0 +1,34 @@
+<html>
+<body>
+    <p id="txt"></p>
+
+    <script>
+        document.getElementById("txt").innerHTML = "<h1>Javascript Basics</h1>";
+
+        const country = "pakistan";
+        let age = 27;
+        age = 50;
+
+        document.getElementById("txt").innerHTML += "<p>Country: " + country + "</p>";
+        document.getElementById("txt").innerHTML += "<p>Age: " + age + "</p>";
+
+        // Data types
+const city = "Swat";              // string
+const temperature = 22;           // number
+const isSunny = true;             // boolean
+const colors = ["red", "green", "blue"]; // array
+const person = {                  // object
+  name: "Shahzad",
+  age: 27,
+  city: "Swat"
+};
+
+document.getElementById("txt").innerHTML += "<p>City: " + city + "</p>";
+document.getElementById("txt").innerHTML += "<p>Temperature: " + temperature + "</p>";
+document.getElementById("txt").innerHTML += "<p>Is Sunny: " + isSunny + "</p>";
+document.getElementById("txt").innerHTML += "<p>Colors: " + colors.join(", ") + "</p>";
+document.getElementById("txt").innerHTML += "<p>Person: " + person.name + ", " + person.age + ", " + person.city + "</p>";
+console.log(person.name);
+    </script>
+</body>
+</html>
